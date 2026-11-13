@@ -61,6 +61,10 @@ The binding and build design also draws on these reference projects:
 These projects are design references, not runtime dependencies.
 See [NOTICE](NOTICE) for pinned revisions, copyright notices, and licenses.
 
+## Citation
+
+Not applicable: this binding combines several upstream audio engines and has no single model or research paper to cite. For research using a particular engine, credit its original author and source linked in Acknowledgments, and record the `pytimestretch` version and selected backend for reproducibility.
+
 ## Features
 
 - `time_stretch`: change duration while keeping pitch, or shift both together.
@@ -393,7 +397,7 @@ backend options raise `UnsupportedOptionError`, and engine failures raise
 `EngineError`. These package errors derive from `PytimestretchError`;
 unrecognized Python keywords raise `TypeError`.
 
-## Development and verification
+## Development
 
 ```bash
 uv sync --group dev
