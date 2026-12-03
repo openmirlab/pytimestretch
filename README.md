@@ -399,6 +399,11 @@ unrecognized Python keywords raise `TypeError`.
 
 ## Development
 
+Maintainer plans and retained research live in the connected Shape workspace.
+Resolve this checkout through the machine-local workspace registry as described
+in `CLAUDE.md`. Package code, regression fixtures and maintained documentation
+remain in this repository.
+
 ```bash
 uv sync --group dev
 uv run pytest -q
