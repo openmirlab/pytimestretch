@@ -63,9 +63,18 @@ audio-tool category remains a separate policy follow-up.
   re-implement engine algorithms. The Python/Numba stretcher is a
   non-blocking research lane; never describe it as an engine replacement.
 - The source version lives only in `src/pytimestretch/__about__.py`.
-- `docs/blueprints/` contains optional local planning and measurement notes.
-  Keep it untracked, ignored, and excluded from distributions. Public docs and
-  verification must stand alone without these files.
+- Working plans, decisions and measurement probes belong to the connected
+  workspace. Public documentation and verification stand alone without those
+  working records.
+
+Before reading or saving plans, progress, retained decisions or probes, resolve
+this Git checkout with the installed Shape workspace helper's
+`connection resolve <checkout>` command. Use the machine-local registry selected
+by `WORKSPACE_CONFIG` or `~/.config/agent-workspace/config.json`, then read the
+selected home policy and project entry. Report a missing or ambiguous binding
+before choosing a record destination. The connected workspace owns these working
+records; package code, regression fixtures and maintained documentation stay in
+this repository under their existing tracking and distribution rules.
 
 ## Development order
 
