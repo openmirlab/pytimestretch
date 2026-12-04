@@ -20,9 +20,11 @@ directly in memory.
 Processing needs no system Rubber Band installation, command-line subprocess,
 intermediate WAV file, or runtime dependency on another Python wrapper.
 
-This is an early-stage package. **v0.2.0 is a GitHub source tag that includes
-`extreme_stretch` and `time_scrub`. There is no PyPI release.**
-The API may change during the 0.x series.
+This is an early-stage package with **no PyPI release**. The historical
+`v0.2.0` source tag includes `extreme_stretch` and `time_scrub`, but predates
+the Bungee-default `time_warp` and later marker-alignment fixes described below.
+The installation recipe pins current-source behavior; at `v0.2.0`, the default
+warp backend was Rubber Band. The API may change during the 0.x series.
 
 ## Acknowledgments
 
@@ -104,7 +106,7 @@ create `.venv` and install the package:
 ```bash
 git clone --recurse-submodules https://github.com/openmirlab/pytimestretch.git
 cd pytimestretch
-git checkout v0.2.0
+git checkout 03525eaa218e445545c66e960cc08eecb88f99a0
 git submodule update --init --recursive
 uv sync --python 3.12 --no-dev
 ```
